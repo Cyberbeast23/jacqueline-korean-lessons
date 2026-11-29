@@ -20,3 +20,6 @@ Korean words: 아침, 점심, 저녁, 일어나요, 자요, 시간, 시, 분, �
 
 ## Day 9 (2026-11-22): Animals & the Zoo
 Korean words: 동물, 강아지, 고양이, 새, 물고기, 토끼, 호랑이, 곰, 동물원, 귀여워요 (audio `audio/korean/day9-*.mp3`, gTTS Korean voice). Writing: descriptive (Bring an Animal to Life: strong verbs, precise nouns, personification).
+
+## Day 10 (2026-11-29): Winter Holidays: Christmas & New Year
+Korean words: 크리스마스, 선물, 케이크, 눈사람, 장갑, 새해, 설날, 떡국, 세배, 복 (audio `audio/korean/day10-*.mp3`, gTTS Korean voice). Writing: problem-solution (The Holiday Waste Mountain: hooks and calls to action).

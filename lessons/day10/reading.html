@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reading Day 10: One Bowl Older</title>
+<style>
+  body{font-family:"Segoe UI",Verdana,Arial,sans-serif;font-size:20px;line-height:1.65;margin:0;background:#fef6f0;color:#1a2b2e}
+  .wrap{max-width:880px;margin:0 auto;padding:20px 18px 80px}
+  a.home{font-size:.9em;color:#c62828}
+  h1{color:#b71c1c;font-size:2em;margin:10px 0}
+  h2{color:#c62828;margin-top:36px;border-bottom:3px solid #ffcdd2;padding-bottom:4px}
+  .box{background:#fff;border-radius:16px;padding:18px 22px;margin:16px 0;box-shadow:0 3px 10px rgba(0,0,0,.07)}
+  .passage{font-family:Georgia,"Times New Roman",serif;font-size:1.1em;line-height:1.8}
+  .passage h3{text-align:center;font-family:"Segoe UI",Verdana,sans-serif;color:#b71c1c;font-size:1.4em;margin:4px 0 14px}
+  .passage p{text-indent:1.5em;margin:0 0 14px}
+  mark.v{background:#fff59d;padding:0 3px;border-radius:4px;font-weight:bold}
+  .tipbox{background:#fff8e1;border-left:8px solid #ffb300}
+  .q{border-left:8px solid #bcaaa4}
+  .q.right{border-left-color:#43a047;background:#f1f8e9}
+  .q.wrong{border-left-color:#e53935;background:#fff5f5}
+  .tag{display:inline-block;font-size:.7em;background:#c62828;color:#fff;border-radius:8px;padding:1px 8px;margin-left:6px;vertical-align:middle}
+  .opt{display:block;width:100%;text-align:left;font-size:.95em;background:#fafafa;border:2px solid #e0e0e0;border-radius:10px;padding:8px 14px;margin:8px 0;cursor:pointer;font-family:inherit}
+  .opt:hover{border-color:#ef9a9a;background:#fff}
+  .opt.sel-right{background:#c8e6c9;border-color:#43a047}
+  .opt.sel-wrong{background:#ffcdd2;border-color:#e53935}
+  .fb{margin-top:6px;font-weight:bold}
+  .fb.good{color:#2e7d32} .fb.bad{color:#c62828}
+  .explain{color:#3e2723;font-weight:normal}
+  select{font-size:.95em;padding:6px 8px;border-radius:8px;border:2px solid #ef9a9a;max-width:100%;font-family:inherit}
+  .vrow{display:flex;flex-wrap:wrap;align-items:center;gap:10px;padding:8px 6px;border-bottom:1px dashed #eee}
+  .vrow .w{font-weight:bold;min-width:140px}
+  .vrow.right{background:#f1f8e9} .vrow.wrong{background:#fff5f5}
+  .mark{font-size:1.2em;min-width:30px}
+  button.main{font-size:1em;padding:10px 20px;border:none;border-radius:10px;cursor:pointer;font-weight:bold;background:#c62828;color:#fff;margin-top:10px}
+  button.main:hover{background:#b71c1c}
+  button.sec{font-size:.95em;padding:8px 16px;border:none;border-radius:10px;cursor:pointer;font-weight:bold;background:#ffe082;color:#5d4037}
+  textarea{width:100%;box-sizing:border-box;font-size:1em;font-family:inherit;padding:10px;border:2px solid #ef9a9a;border-radius:10px;min-height:120px}
+  #model{display:none;background:#ffebee;border-radius:10px;padding:10px 14px;margin-top:10px}
+  #scoreBox{position:sticky;bottom:0;background:#b71c1c;color:#fff;border-radius:16px 16px 0 0;padding:12px 20px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-top:30px}
+  #scoreBox button{font-size:.95em;padding:8px 16px;border:none;border-radius:10px;cursor:pointer;font-weight:bold;background:#ffca28;color:#3e2723}
+  #final{display:none;text-align:center;border:4px solid #43a047;font-size:1.1em}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="home" href="../../index.html">&larr; Back to all lessons</a>
+<h1>📖 Reading Day 10: One Bowl Older</h1>
+
+<div class="box tipbox">
+  <strong>Before you read:</strong> Good readers dig for clues.
+  <ul>
+    <li><strong>Preview:</strong> Read the title. What do you expect the passage to cover?</li>
+    <li><strong>Pause:</strong> After each paragraph, say its main idea in one sentence.</li>
+    <li><strong>Words in <mark class="v">yellow</mark></strong> are vocabulary. Use context to figure out their meaning.</li>
+  </ul>
+</div>
+
+<div class="box passage" id="passage">
+<h3>One Bowl Older</h3>
+<p style="text-indent:0;font-size:.85em;color:#546e7a"><em>A story about Seollal, Korea's Lunar New Year.</em></p>
+<p>Ji-woo had celebrated New Year's Eve in Vancouver every year of her life: fireworks over the harbour, a countdown on TV, and a sleepy "Happy New Year!" at midnight. So when her parents said the family would spend Seollal, the Lunar New Year, at her grandmother's house in Jeonju, she shrugged. "It's just New Year again, but in February," she said.</p>
+<p>She was wrong from the first morning. The train station in Seoul was <mark class="v">bustling</mark>. Thousands of families squeezed onto trains and buses, carrying boxes of fruit, bags of gifts, and sleeping babies. Her father laughed. "Half of Korea goes home for Seollal," he said. "The highways are full for days."</p>
+<p>Grandma's house was small and warm, and it smelled of sesame oil and simmering beef broth. In the kitchen, aunts and cousins Ji-woo had only seen on video calls were frying pancakes and slicing long white sticks of rice cake into thin coins. Nobody seemed to rest. Ji-woo was handed an apron before she had taken off her coat.</p>
+<p>That evening, her cousin Min-ho, who was ten, explained the rules. "Tomorrow you wear hanbok," he said, pointing to a bright jacket with rainbow-striped sleeves. "Then we do sebae for Grandma and Grandpa. You kneel, put your hands on your forehead, and bow all the way down. Don't giggle. It's serious."</p>
+<p>"What happens after?" Ji-woo asked.</p>
+<p>Min-ho grinned. "Sebaetdon. Money in an envelope." He lowered his voice. "Last year I got enough for a whole video game."</p>
+<p>Ji-woo couldn't sleep that night. Her stomach fluttered with <mark class="v">anticipation</mark>. What if she bowed the wrong way? What if she laughed?</p>
+<p>In the morning, the whole family lined up in the main room. Grandpa and Grandma sat on cushions against the wall, looking calm and proud. One by one, the grandchildren stepped forward. When it was Ji-woo's turn, the room grew quiet. It was a <mark class="v">solemn</mark> moment, and she suddenly understood why Min-ho had warned her. She placed her hands on her forehead, knelt, and bowed until her hands touched the floor. "새해 복 많이 받으세요," she said carefully. Receive lots of luck in the new year.</p>
+<p>Grandma's eyes filled with tears. She took Ji-woo's hands and spoke slowly so she would understand: "You came such a long way. That is the best present." Then she pressed a crisp envelope into her palm.</p>
+<p>Breakfast was a steaming bowl of tteokguk, the white rice-cake soup. "Eat it all," said Grandpa. "In Korea, it's a <mark class="v">custom</mark> that one bowl of tteokguk makes you one year older." Min-ho immediately asked for a second bowl. "Then I'll be twelve," he announced, and everyone laughed.</p>
+<p>That afternoon they played yunnori, throwing four wooden sticks into the air and racing pieces around a cloth board, shouting at every lucky throw.</p>
+<p>On the train back to Seoul, Ji-woo held her envelope. She hadn't opened it yet. She realized she didn't need to. Seollal wasn't a countdown to midnight. It was a whole family, stretched across an ocean, folding itself back together for three days.</p>
+<p style="text-indent:0;font-size:.8em;color:#546e7a;text-align:right">About 520 words</p>
+</div>
+
+<h2>Part 1: Comprehension</h2>
+<p>Click the best answer. Only your <strong>first click</strong> counts toward your score, but you can keep trying to find the right answer.</p>
+<div id="mc"></div>
+
+<h2>Part 2: Think Deeper (not scored)</h2>
+<div class="box">
+  <p><strong>At the start, Ji-woo says Seollal is "just New Year again, but in February." By the end, how has her opinion changed? In 2 to 4 sentences, explain the change and use at least two details from the passage as evidence (for example: <em>the bustling station, the solemn sebae, Grandma's words, the unopened envelope</em>).</strong></p>
+  <textarea id="openAns" placeholder="Write your answer here..."></textarea>
+  <p><button type="button" class="sec" id="showModel">Compare with a model answer</button></p>
+  <div id="model"><strong>Model answer:</strong> At first Ji-woo thinks Seollal is just another New Year's party with a different date, but by the end she understands that it is really about family coming together. The bustling station showed her that "half of Korea" travels home, and the solemn sebae made her see how much respect the holiday holds. When Grandma said that Ji-woo coming such a long way was "the best present," Ji-woo realized the people mattered more than the money, which is why she doesn't even need to open her envelope.<br><em>Did you explain the change AND support it with at least two details? Strong work if so!</em></div>
+</div>
+
+<h2>Part 3: Vocabulary</h2>
+<div class="box">
+  <h3 style="margin-top:0">A. Match each word to its meaning</h3>
+  <p>Choose the meaning that fits how the word is used in the passage.</p>
+  <div id="vmatch"></div>
+  <h3>B. Fill in the blank</h3>
+  <p>Choose the vocabulary word that best completes each sentence.</p>
+  <div id="vfill"></div>
+  <button type="button" class="main" id="checkVocab">Check my vocabulary</button>
+  <div class="fb" id="vocabFb"></div>
+</div>
+
+<div class="box" id="final"></div>
+<div id="scoreBox">
+  <span id="scoreText"></span>
+  <button type="button" id="finishBtn">I'm done! Show my final score</button>
+</div>
+</div>
+
+<script>
+var MC = [
+ {q:"Which sentence best states the <strong>main idea</strong> of the passage?",
+  o:["Korean trains are very crowded in February.",
+     "During her first Seollal in Korea, Ji-woo learns that the holiday is about family, respect, and being together.",
+     "Min-ho wants to buy a video game with his New Year's money.",
+     "Tteokguk is a soup made with rice cakes."],
+  a:1, e:"Only this choice sums up the whole story: who (Ji-woo), what (her first Seollal), and the lesson she learns."},
+ {q:"Where does Ji-woo's grandmother live?", tag:"Detail",
+  o:["Vancouver","Seoul","Jeonju","Busan"],
+  a:2, e:"Paragraph 1: the family will spend Seollal \"at her grandmother's house in Jeonju.\""},
+ {q:"In paragraph 2, the station is described as <strong>bustling</strong>. Which details help you understand that word?", tag:"Vocabulary in context",
+  o:["Grandma's house was small and warm","Thousands of families squeezed onto trains and buses carrying fruit, gifts and babies","Her father laughed","The highways are full for days"],
+  a:1, e:"Bustling means full of busy, moving people: thousands of families squeezing onto trains is a perfect picture of it."},
+ {q:"Why does Min-ho warn Ji-woo, \"Don't giggle. It's serious\"?", tag:"Inference",
+  o:["He wants to play a trick on her","The sebae is a respectful ceremony for elders, and laughing would be rude","Grandpa doesn't like noise","He is jealous of her hanbok"],
+  a:1, e:"Sebae shows deep respect to grandparents, so it is done quietly and carefully."},
+ {q:"Why couldn't Ji-woo sleep the night before Seollal?", tag:"Detail",
+  o:["The house was too cold","She was excited and nervous about doing the bow correctly","Min-ho was playing video games","She was hungry"],
+  a:1, e:"Paragraph 7: her stomach \"fluttered with anticipation\" and she worried, \"What if she bowed the wrong way?\""},
+ {q:"What does Grandma mean when she says, \"You came such a long way. That is the best present\"?", tag:"Inference",
+  o:["She wanted Ji-woo to bring a gift","Having her granddaughter there in person matters more to her than any gift","She thinks the train was too slow","She is upset that Ji-woo was late"],
+  a:1, e:"Ji-woo travelled from Canada; for Grandma, being together is the real gift."},
+ {q:"According to Grandpa, what is the custom about eating tteokguk?", tag:"Detail",
+  o:["It brings rain for the crops","One bowl makes you one year older","You must eat it at midnight","Only children may eat it"],
+  a:1, e:"Paragraph 10: \"one bowl of tteokguk makes you one year older.\" That's why Min-ho jokes about a second bowl!"},
+ {q:"Why does the author include Min-ho asking for a second bowl?", tag:"Author's craft",
+  o:["To add humour and show his playful personality","To explain how tteokguk is cooked","To show that he is very hungry","To describe Grandma's kitchen"],
+  a:0, e:"His joke (\"Then I'll be twelve\") makes everyone laugh and lightens the mood after the serious bow."},
+ {q:"Which event happened <strong>first</strong>?", tag:"Sequence",
+  o:["Ji-woo did sebae for her grandparents","The family played yunnori","Ji-woo was handed an apron in the kitchen","Ji-woo ate tteokguk for breakfast"],
+  a:2, e:"She got the apron on arrival day, before the morning sebae, the tteokguk breakfast, and the afternoon yunnori."},
+ {q:"Why doesn't Ji-woo open her envelope on the train?", tag:"Theme",
+  o:["She forgot about it","She is saving it for a video game","She has realized the money isn't what made Seollal special; her family was","Her parents told her not to"],
+  a:2, e:"\"She realized she didn't need to\": the real treasure of Seollal was the family folding itself back together."}
+];
+
+var VOCAB = ["bustling","anticipation","solemn","custom"];
+var DEFS = {
+ bustling:"full of busy, noisy activity and people moving around",
+ anticipation:"an excited (sometimes nervous) feeling while waiting for something to happen",
+ solemn:"serious and respectful, not a time for joking",
+ custom:"a traditional way of doing something that a group of people has followed for a long time"
+};
+var FILL = [
+ {s:"The night before her first piano recital, Ana was too full of ____ to sleep.", a:"anticipation"},
+ {s:"On Remembrance Day, there is a ____ moment of silence at 11 a.m.", a:"solemn"},
+ {s:"It is a Korean ____ to bow to elders on New Year's morning.", a:"custom"},
+ {s:"The ____ market was packed with shoppers buying fruit and gifts.", a:"bustling"}
+];
+var FILL_OPTIONS = ["bustling","anticipation","solemn","custom","loyal","haggard"];
+
+var PRAISE=["Nice work!","Correct! Sharp reading!","Yes! You found the evidence!","Excellent thinking!","Right!"];
+function pick(a){return a[Math.floor(Math.random()*a.length)];}
+function shuffled(arr,seed){var a=arr.slice(),s=seed;for(var i=a.length-1;i>0;i--){s=(s*9301+49297)%233280;var j=Math.floor(s/233280*(i+1));var t=a[i];a[i]=a[j];a[j]=t;}return a;}
+
+var mcState=MC.map(function(){return {answered:false,firstRight:false,done:false};});
+var vocabScore=0, vocabChecked=false;
+var VOCAB_TOTAL=VOCAB.length+FILL.length;
+
+function buildMC(){
+  var box=document.getElementById("mc");
+  MC.forEach(function(item,i){
+    var d=document.createElement("div"); d.className="box q"; d.id="mc"+i;
+    var html="<div><strong>"+(i+1)+".</strong> "+item.q+(item.tag?'<span class="tag">'+item.tag+'</span>':"")+"</div>";
+    item.o.forEach(function(opt,j){ html+='<button type="button" class="opt" data-i="'+i+'" data-j="'+j+'">'+String.fromCharCode(65+j)+". "+opt+"</button>"; });
+    html+='<div class="fb" id="mcfb'+i+'"></div>';
+    d.innerHTML=html; box.appendChild(d);
+  });
+  box.addEventListener("click",function(e){
+    var b=e.target.closest?e.target.closest(".opt"):e.target; if(!b||!b.classList.contains("opt"))return;
+    answerMC(+b.getAttribute("data-i"),+b.getAttribute("data-j"),b);
+  });
+}
+function answerMC(i,j,btn){
+  var st=mcState[i], item=MC[i], fb=document.getElementById("mcfb"+i), card=document.getElementById("mc"+i);
+  if(st.done) return;
+  var right=(j===item.a);
+  if(!st.answered){ st.answered=true; st.firstRight=right; }
+  if(right){
+    st.done=true; btn.classList.add("sel-right"); card.className="box q right";
+    fb.className="fb good"; fb.innerHTML="✅ "+pick(PRAISE)+' <span class="explain">'+item.e+"</span>";
+  } else {
+    btn.classList.add("sel-wrong"); card.className="box q wrong";
+    fb.className="fb bad"; fb.innerHTML="❌ Not quite. Look back at the passage and try another answer.";
+  }
+  updateScore();
+}
+function buildVocab(){
+  var m=document.getElementById("vmatch");
+  var defOrder=shuffled(VOCAB,22);
+  VOCAB.forEach(function(w,i){
+    var row=document.createElement("div"); row.className="vrow"; row.id="vm"+i;
+    var sel='<select id="vsel'+i+'" aria-label="Meaning of '+w+'"><option value="">- choose a meaning -</option>';
+    defOrder.forEach(function(k){ sel+='<option value="'+k+'">'+DEFS[k]+'</option>'; });
+    sel+="</select>";
+    row.innerHTML='<span class="mark" id="vmk'+i+'"></span><span class="w">'+w+'</span>'+sel;
+    m.appendChild(row);
+  });
+  var f=document.getElementById("vfill");
+  FILL.forEach(function(item,i){
+    var row=document.createElement("div"); row.className="vrow"; row.id="vf"+i;
+    var sel='<select id="fsel'+i+'" aria-label="Blank '+(i+1)+'"><option value="">- choose -</option>';
+    FILL_OPTIONS.forEach(function(w){ sel+='<option value="'+w+'">'+w+'</option>'; });
+    sel+="</select>";
+    var parts=item.s.split("____");
+    row.innerHTML='<span class="mark" id="vfk'+i+'"></span><span>'+(i+1)+'. '+parts[0]+sel+parts[1]+'</span>';
+    f.appendChild(row);
+  });
+}
+function checkVocab(){
+  var score=0, blank=0;
+  VOCAB.forEach(function(w,i){
+    var v=document.getElementById("vsel"+i).value, ok=(v===w);
+    if(!v) blank++;
+    if(ok) score++;
+    document.getElementById("vm"+i).className="vrow "+(ok?"right":"wrong");
+    document.getElementById("vmk"+i).textContent=ok?"✅":"❌";
+  });
+  FILL.forEach(function(item,i){
+    var v=document.getElementById("fsel"+i).value, ok=(v===item.a);
+    if(!v) blank++;
+    if(ok) score++;
+    document.getElementById("vf"+i).className="vrow "+(ok?"right":"wrong");
+    document.getElementById("vfk"+i).textContent=ok?"✅":"❌";
+  });
+  vocabScore=score; vocabChecked=true;
+  var fb=document.getElementById("vocabFb");
+  if(score===VOCAB_TOTAL){ fb.className="fb good"; fb.textContent="🌟 "+score+" / "+VOCAB_TOTAL+". Perfect! Your Seollal vocabulary deserves a whole envelope of 세뱃돈!"; }
+  else { fb.className="fb bad"; fb.textContent=score+" / "+VOCAB_TOTAL+" correct"+(blank?" ("+blank+" left blank)":"")+". Fix the ❌ ones and check again."; }
+  updateScore();
+}
+function scores(){
+  var mc=0,answered=0; mcState.forEach(function(s){ if(s.firstRight) mc++; if(s.answered) answered++; });
+  return {mc:mc,answered:answered,vocab:vocabScore};
+}
+function updateScore(){
+  var s=scores();
+  document.getElementById("scoreText").textContent="Comprehension: "+s.mc+" / "+MC.length+" · Vocabulary: "+(vocabChecked?s.vocab:"-")+" / "+VOCAB_TOTAL;
+}
+function finish(){
+  if(!vocabChecked) checkVocab();
+  var s=scores(), total=MC.length+VOCAB_TOTAL, got=s.mc+s.vocab, pct=Math.round(100*got/total);
+  var msg = pct===100 ? "🏆 A perfect score! Outstanding reading!" :
+            pct>=80 ? "🌟 Fantastic work! You read carefully and used evidence." :
+            pct>=60 ? "💪 Solid effort! Reread the paragraphs for the questions you missed." :
+                      "🌱 Challenging passage. Read it once more, slowly, and try again.";
+  var f=document.getElementById("final"); f.style.display="block";
+  f.innerHTML="<h2 style='border:none;margin-top:0'>Final Score: "+got+" / "+total+" ("+pct+"%)</h2>"+
+    "<p>Comprehension (first tries): "+s.mc+" / "+MC.length+(s.answered<MC.length?" (you skipped "+(MC.length-s.answered)+")":"")+"<br>Vocabulary: "+s.vocab+" / "+VOCAB_TOTAL+"</p><p>"+msg+"</p>"+
+    "<p style='font-size:.85em;color:#546e7a'>Finished on "+new Date().toLocaleString("en-CA")+"</p>";
+  f.scrollIntoView({behavior:"smooth"});
+}
+buildMC(); buildVocab(); updateScore();
+document.getElementById("checkVocab").addEventListener("click",checkVocab);
+document.getElementById("finishBtn").addEventListener("click",finish);
+document.getElementById("showModel").addEventListener("click",function(){document.getElementById("model").style.display="block";});
+</script>
+</body>
+</html>
